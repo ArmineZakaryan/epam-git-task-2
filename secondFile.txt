@@ -1,0 +1,18 @@
+Line 1: Git basics
+Line 2: Branching
+Line 3: Merging
+Line 4: Rebasing
+Line 5: Cherry-pick
+Line 6: Stashing
+Line 7: Reset
+Line 8: Revert
+Line 9: Conflicts
+Line 10: Remote repository
+
+
+
+
+
+
+
+
