@@ -1,7 +1,7 @@
-Line 1: Java
-Line 2: Spring
-Line 3: Hibernate
-Line 4: SQL
+Line 1: Java Core
+Line 2: Spring Framework
+Line 3: Hibernate ORM
+Line 4: SQL Database
 Line 5: Git
 Line 6: Maven
 Line 7: REST API
