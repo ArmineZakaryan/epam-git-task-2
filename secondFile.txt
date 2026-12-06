@@ -1,5 +1,5 @@
-Line 1: Git basics
-Line 2: Branching
+Line 1: Git version control
+Line 2: Git branch management
 Line 3: Merging
 Line 4: Rebasing
 Line 5: Cherry-pick
