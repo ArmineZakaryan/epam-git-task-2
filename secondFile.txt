@@ -8,11 +8,3 @@ Line 7: Reset
 Line 8: Revert
 Line 9: Conflicts
 Line 10: Remote repository
-
-
-
-
-
-
-
-
