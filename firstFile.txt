@@ -1,5 +1,5 @@
-Line 1: Java Core
-Line 2: Spring Framework
+Line 1: Java Programming Language
+Line 2: Spring Boot Framework
 Line 3: Hibernate ORM
 Line 4: SQL Database
 Line 5: Git
